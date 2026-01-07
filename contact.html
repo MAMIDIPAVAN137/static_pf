@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Mamidi Pavan</title>
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- EmailJS SDK (Optional Placeholder) -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // emailjs.init("YOUR_PUBLIC_KEY"); // User needs to add their key
+        })();
+    </script>
+</head>
+<body class="light-mode">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Mamidi Pavan<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+            <i class="fas fa-moon"></i>
+        </button>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <span class="close-menu">&times;</span>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="active">Contact</a>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="section" style="padding-top:120px; min-height:80vh;">
+        <h1 class="section-title center">Get In Touch</h1>
+        <div class="container contact-wrapper">
+            
+            <!-- Contact Info -->
+            <div class="contact-info-panel neumorphic">
+                <h3 style="margin-bottom:1rem; color:var(--accent);">Contact Information</h3>
+                <p style="color:var(--text-muted); margin-bottom:2rem;">
+                    Feel free to reach out for collaborations, freelance work, or just to say hi! I'm always open to discussing new projects and ideas.
+                </p>
+                
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>mamidipavan1432@gmail.com</span>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+91 7799538830</span>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Andhra Pradesh, India</span>
+                </div>
+
+                <div class="social-links-panel">
+                    <a href="https://github.com/MAMIDIPAVAN137" class="social-btn" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/mamidi-pavan-352391286" class="social-btn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com/unique_pavan_137/" class="social-btn" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-panel neumorphic">
+                <form action="mailto:pavanmam1432@gmail.com" method="post" enctype="text/plain" id="contact-form">
+                    <div class="form-group">
+                        <label style="display:block; margin-bottom:0.5rem; font-weight:500;">Full Name</label>
+                        <input type="text" name="name" id="user-name" class="neumorphic-inset" required style="width:100%; padding:1rem; border:none; border-radius:10px; background:var(--bg-color); color:var(--text-main); margin-bottom: 1.5rem;" placeholder="Your Name">
+                    </div>
+                    
+                    <div class="form-group" style="display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <label style="display:block; margin-bottom:0.5rem; font-weight:500;">Phone Number</label>
+                            <input type="tel" name="phone" id="user-phone" class="neumorphic-inset" style="width:100%; padding:1rem; border:none; border-radius:10px; background:var(--bg-color); color:var(--text-main);" placeholder="+91 XXXXX XXXXX">
+                        </div>
+                        <div style="flex: 1; min-width: 200px;">
+                             <label style="display:block; margin-bottom:0.5rem; font-weight:500;">Email</label>
+                             <input type="email" name="email" id="user-email" class="neumorphic-inset" required style="width:100%; padding:1rem; border:none; border-radius:10px; background:var(--bg-color); color:var(--text-main);" placeholder="Your Email">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label style="display:block; margin-bottom:0.5rem; font-weight:500;">Subject</label>
+                        <input type="text" name="subject" id="user-subject" class="neumorphic-inset" required style="width:100%; padding:1rem; border:none; border-radius:10px; background:var(--bg-color); color:var(--text-main); margin-bottom: 1.5rem;" placeholder="Project Discussion">
+                    </div>
+
+                    <div class="form-group">
+                        <label style="display:block; margin-bottom:0.5rem; font-weight:500;">Message</label>
+                        <textarea name="message" id="user-message" rows="5" class="neumorphic-inset" required style="width:100%; padding:1rem; border:none; border-radius:10px; background:var(--bg-color); color:var(--text-main); font-family:inherit; margin-bottom: 1.5rem;" placeholder="Your Message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn primary" style="width:100%;">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-socials">
+            <a href="https://github.com/MAMIDIPAVAN137" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/mamidi-pavan-352391286" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://unstop.com/u/pavanmam33137" target="_blank"><i class="fas fa-chart-line"></i></a>
+            <a href="https://www.instagram.com/unique_pavan_137/" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p>&copy; 2026 Mamidi Pavan. All Rights Reserved.</p>
+
+    </footer>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>
+        (function () {
+            emailjs.init("DXWC0mvhfG3koD9MZ"); // 🔁 replace
+        })();
+    </script>
+    <script>
+        document.getElementById("contact-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            emailjs.send("service_0hzusgp", "template_5bhqvk6", {
+                name: document.getElementById("user-name").value,
+                phone: document.getElementById("user-phone").value,
+                email: document.getElementById("user-email").value,
+                subject: document.getElementById("user-subject").value,
+                message: document.getElementById("user-message").value,
+            })
+            .then(
+                function () {
+                    alert("✅ Message sent successfully!");
+                    document.getElementById("contact-form").reset();
+                },
+                function (error) {
+                    alert("❌ Failed to send message");
+                    console.error(error);
+                }
+            );
+        });
+    </script>
+</body>
+</html>

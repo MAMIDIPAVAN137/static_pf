@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects | Mamidi Pavan</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light-mode">
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">Mamidi Pavan<span class="dot">.</span></div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+        <i class="fas fa-moon"></i>
+    </button>
+    <div class="hamburger">
+        <i class="fas fa-bars"></i>
+    </div>
+</nav>
+
+<!-- Mobile Menu Overlay -->
+<div class="mobile-menu">
+    <span class="close-menu">&times;</span>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html" class="active">Projects</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<!-- Header -->
+<section class="section" style="padding-top:120px;">
+  <div class="container center">
+    <h1 class="page-title">Projects</h1>
+    
+    <div class="projects-controls">
+        <input type="text" id="project-search" class="neumorphic-input" placeholder="Search projects..." />
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="analytics">Analytics</button>
+          <button class="filter-btn" data-filter="automation">Automation</button>
+          <button class="filter-btn" data-filter="ai">AI / Cloud</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section class="section">
+  <div class="projects-grid" id="projects-container">
+
+    <!-- Project 1 -->
+    <div class="project-card" data-category="analytics">
+      <div class="card-image">
+         <div class="card-inner">
+             <div class="card-front">
+                 <img src="assets/project-analytics.png" alt="Reporting Framework">
+                 <div class="badge">Analytics</div>
+             </div>
+             <div class="card-back">
+                 <a href="https://github.com/MAMIDIPAVAN137" target="_blank">View Code</a>
+             </div>
+         </div>
+      </div>
+      <div class="card-content">
+        <h3>Systematized Data Reporting Framework</h3>
+        <p>
+          <strong>Excel, Power Automate, SharePoint</strong><br>
+          Automated KPI reporting system with centralized datasets, pivot-based dashboards,
+          and scheduled refresh workflows reducing manual effort.
+        </p>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card" data-category="web">
+      <div class="card-image">
+         <div class="card-inner">
+             <div class="card-front">
+                 <img src="assets/project-web.png" alt="Portfolio Platform">
+                 <div class="badge">Web</div>
+             </div>
+             <div class="card-back">
+                 <a href="https://github.com/MAMIDIPAVAN137" target="_blank">View Code</a>
+             </div>
+         </div>
+      </div>
+      <div class="card-content">
+        <h3>Data-Driven Portfolio Management</h3>
+        <p>
+          <strong>Python, Django, SQLite</strong><br>
+          Dynamic portfolio platform using relational databases, Django ORM,
+          and CRUD operations replacing static web pages.
+        </p>
+      </div>
+    </div>
+
+
+    <!-- Project 4 -->
+    <div class="project-card" data-category="automation">
+      <div class="card-image">
+         <div class="card-inner">
+             <div class="card-front">
+                 <img src="assets/project-automation.png" alt="Resource Scheduler">
+                 <div class="badge">Automation</div>
+             </div>
+             <div class="card-back">
+                 <a href="https://github.com/MAMIDIPAVAN137" target="_blank">View Code</a>
+             </div>
+         </div>
+      </div>
+      <div class="card-content">
+        <h3>Campus Resource Scheduler</h3>
+        <p>
+          <strong>Microsoft Forms, SharePoint, Power Automate</strong><br>
+          Automated campus booking system preventing double-booking of events,
+          labs, clubs, and seminars with conflict-free slot allocation.
+        </p>
+      </div>
+    </div>
+
+    <!-- Project 5 -->
+    <div class="project-card" data-category="ai">
+      <div class="card-image">
+         <div class="card-inner">
+             <div class="card-front">
+                 <img src="assets/project-ai.png" alt="Renovation AI">
+                 <div class="badge">AI / Cloud</div>
+             </div>
+             <div class="card-back">
+                 <a href="https://github.com/MAMIDIPAVAN137" target="_blank">View Code</a>
+             </div>
+         </div>
+      </div>
+      <div class="card-content">
+        <h3>AI-Powered Renovation System</h3>
+        <p>
+          <strong>Google Cloud, BigQuery, AI Models</strong><br>
+          Image-based AI system that validates images, detects interior objects,
+          recommends suitable replacements, and generates redesigned visuals.
+        </p>
+      </div>
+    </div>
+
+    <!-- Project 6 -->
+    <div class="project-card" data-category="automation">
+      <div class="card-image">
+         <div class="card-inner">
+             <div class="card-front">
+                 <img src="assets/project-automation.png" alt="Course Recommendation">
+                 <div class="badge">Automation</div>
+             </div>
+             <div class="card-back">
+                 <a href="https://github.com/MAMIDIPAVAN137" target="_blank">View Code</a>
+             </div>
+         </div>
+      </div>
+      <div class="card-content">
+        <h3>Automated Course Recommendation</h3>   
+        <p>
+          <strong>Forms, SharePoint, Power Automate, Excel</strong><br>
+          Created automated workflows to collect, validate, and compare course data,
+          generating personalized recommendations and visual dashboards.
+        </p>
+      </div>
+    </div>
+
+
+
+  </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-socials">
+            <a href="https://github.com/MAMIDIPAVAN137" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/mamidi-pavan-352391286" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://unstop.com/u/pavanmam33137" target="_blank"><i class="fas fa-chart-line"></i></a>
+            <a href="https://www.instagram.com/unique_pavan_137/" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p>&copy; 2026 Mamidi Pavan. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Modal -->
+    <div id="project-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <div class="modal-content">
+            <h2 id="modal-title"></h2>
+            <img id="modal-image" src="" alt="Project Image" style="display:none; max-height:300px; width:auto; margin:0 auto 1rem; border-radius:10px;">
+            <p id="modal-desc" style="text-align: left; color: var(--text-muted);"></p>
+        </div>
+    </div>
+
+
+    <!-- Script -->
+    <script src="script.js"></script>
+
+    <!-- Project Filter & Modal Script -->
+    <script>
+    (function() {
+      const searchInput = document.getElementById("project-search");
+      const cards = document.querySelectorAll(".project-card");
+      const filterBtns = document.querySelectorAll(".filter-btn");
+
+      // Modal Elements
+      const modal = document.getElementById("project-modal");
+      const modalTitle = document.getElementById("modal-title");
+      const modalDesc = document.getElementById("modal-desc");
+      const modalImg = document.getElementById("modal-image");
+      const closeBtn = document.querySelector(".close-modal");
+
+      // Full Project Details Data
+      const projectDetails = {
+          "Systematized Data Reporting Framework": {
+              desc: "<strong>Technologies:</strong> Excel, Power Automate, SharePoint<br><br>Structured an end-to-end reporting framework during internship. Produced KPI-focused Excel dashboards and computerized refresh via Power Automate. Centralized dataset management using SharePoint lists. This reduced manual reporting time by 40%."
+          },
+          "Data-Driven Portfolio Management": {
+              desc: "<strong>Technologies:</strong> Python, Django, SQLite<br><br>Engineered a dynamic portfolio platform to maintain records. Planned relational database schemas and optimized queries. Migrated from static pages to database-driven rendering, allowing for real-time updates of projects and certifications."
+          },
+           "Student Performance Insight Analysis": {
+              desc: "<strong>Technologies:</strong> Python, Excel<br><br>Evaluated academic performance datasets to assess accuracy and engagement. Transformed raw datasets by resolving inconsistencies. Summarized insights through concise reports, identifying key factors affecting student grades."
+          },
+          "Campus Resource Scheduler": {
+              desc: "<strong>Technologies:</strong> Microsoft Forms, SharePoint, Power Automate<br><br>Automated campus booking system preventing double-booking of events, labs, clubs, and seminars with conflict-free slot allocation. Features include automated email confirmations and a central calendar view."
+          },
+          "AI-Powered Renovation System": {
+              desc: "<strong>Technologies:</strong> Google Cloud, BigQuery, AI Models<br><br>Image-based AI system that validates images, detects interior objects, recommends suitable replacements, and generates redesigned visuals. Leveraged Computer Vision API for object detection."
+          },
+          "Automated Course Recommendation": {
+              desc: "<strong>Technologies:</strong> Forms, SharePoint, Power Automate, Excel<br><br>Created automated workflows to collect, validate, and compare course data. Generated personalized recommendations and visual dashboards. Streamlined the advisory process for over 500 students."
+          }
+      };
+
+      // Search Logic
+      if (searchInput) {
+        searchInput.addEventListener("input", () => {
+            const value = searchInput.value.toLowerCase();
+            cards.forEach(card => {
+            card.style.display = card.innerText.toLowerCase().includes(value)
+                ? "block" : "none";
+            });
+        });
+      }
+
+      // Filter Logic
+      if (filterBtns) {
+        filterBtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+            filterBtns.forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+
+            const filter = btn.dataset.filter;
+            cards.forEach(card => {
+                card.style.display =
+                filter === "all" || card.dataset.category.includes(filter)
+                ? "block" : "none";
+            });
+            });
+        });
+      }
+
+      // Modal Logic
+      cards.forEach(card => {
+          const contentDiv = card.querySelector('.card-content');
+          const title = card.querySelector('h3').innerText;
+
+          contentDiv.style.cursor = "pointer";
+          contentDiv.addEventListener('click', () => {
+              const details = projectDetails[title];
+              modalTitle.innerText = title;
+              
+              if(details) {
+                  modalDesc.innerHTML = details.desc;
+              } else {
+                  // Fallback to existing text if no detailed data
+                  modalDesc.innerHTML = card.querySelector('p').innerHTML;
+              }
+
+              // Optional: Show image in modal too if needed, grabbing from card-front
+              const img = card.querySelector('.card-front img');
+              if(img) {
+                  modalImg.src = img.src;
+                  modalImg.style.display = "block";
+              }
+
+              if (modal) modal.style.display = "flex";
+          });
+      });
+
+      if (closeBtn) {
+        closeBtn.addEventListener('click', () => {
+            modal.style.display = "none";
+        });
+      }
+
+      window.addEventListener('click', (e) => {
+          if (e.target == modal) {
+              modal.style.display = "none";
+          }
+      });
+    })();
+    </script>
+</body>
+</html>
